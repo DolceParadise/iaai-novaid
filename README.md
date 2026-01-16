@@ -1,2 +1,2 @@
 # iaai-novaid
-This repository contains all supplementary information and additional details pertaining to the submission of the research paper titled "NOVAID: Natural-language Observability Visualization Assistant for ITOps Dashboard Widget Generation" into IAAI'26
+Our research paper titled "NOVAID: Natural-language Observability Visualization Assistant for ITOps Dashboard Widget Generation" was unanimously accepted into the Emerging Applications of AI track at the Thirty-Eighth Annual Conference on Innovative Applications of Artificial Intelligence (IAAI-26). This repository contains all supplementary information and additional details pertaining to the submission to IAAI'26. 
